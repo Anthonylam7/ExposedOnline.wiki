@@ -7,7 +7,7 @@ Specify each card in JSON/XML if the card is restricted to a game player number 
 
 Every object is accessed by reference (naturally in Java). So if a card property is
 changed in a List, then it will be reflected on all lists that also contain that reference.
-
+```
 Modes: 2 (4x4, 2 targets), 3-4 (5x5, 3 targets), 5-6 (6x6, 4 targets) players
 Ex:
 	<card>
@@ -79,3 +79,4 @@ Game {
 	
 	
 }
+```
