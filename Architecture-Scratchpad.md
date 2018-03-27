@@ -26,7 +26,7 @@ Card {
 	int wallets
 	
 	init(name, descr) {
-		initialize name and descr
+		initialize name and description
 	}
 }
 
@@ -37,35 +37,30 @@ Player {
 	init(card) {
 		initialize card
 	}
-	
-	
 }
-
-
 
 Game {
 	Queue<Card> deck
 	List<Player> players
 	List<Card> cardsOnGrid
 	List<Card> targetCards
-	int boardHeigth
-	int boardWidth
+	int size
 	
 	init() {
-		- Initialize varialbes
-		- Ask for number of players. Based on this, intialize board dimmensions (read rules for specifications on this)
-		- Go through init file. For each XML/JSON high level taget
+		- Initialize variables
+		- Ask for number of players. Based on this, initialize board dimensions (read rules for specifications on this)
+		- Go through init file. For each XML/JSON high level target
 			- if mode corresponds to current game mode
-				- Create card with name and descr
+				- Create card with name and description
 				- Add to deck
 		- Shuffle deck 
 		- Create players (based on number asked) and give them each the next card on deck (actually poll from deck)
 		- Assign local xLoc and yLoc to 0. This is for coordinate (0,0)
 		- For each card in deck (without polling from deck)
 			- Assign local xLoc and yLoc to card xLoc and yLoc
-			- Assign card's wallet to the initial number of wallet (number of wallets based on whether its corner card or not)
+			- Assign card's wallet to the initial number of wallets (number of wallets based on whether its corner card or not)
 			- Add card to cardsOnGrid
-			- Carefully increment local xLoc and yLoc such that it stays within the board dimmensions
+			- Carefully increment local xLoc and yLoc such that it stays within the board dimensions
 		- Shuffle deck again
 		- Poll numTarget (based on game mode) from deck, modify the card's var to true, add card to targetCards list
 	}
@@ -73,10 +68,6 @@ Game {
 	gameloop() {
 		- Check if there is a winner. Function.
 		- Ask player for action
-		- 
-
 	}	
-	
-	
 }
 ```
