@@ -23,3 +23,4 @@
 
 ## Tutorials
 1. https://medium.com/front-end-hacking/getting-started-with-your-react-app-with-express-server-1c701a3c6edb
+2. (basic scss)https://sass-lang.com/guide
